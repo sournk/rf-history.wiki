@@ -1,1 +1,1 @@
-Найти в Telegram бота (@rfhistoryanalyserbot)[https://t.me/rfhistoryanalyserbot]
+Найти в Telegram бота [@rfhistoryanalyserbot](https://t.me/rfhistoryanalyserbot)
